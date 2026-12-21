@@ -10,7 +10,8 @@ Choose **Pictures of this place** to find geotagged media around a town or coord
 
 - Searches arbitrary text through Wikimedia's public Action API, including audio files.
 - Shows each result's title, creator, original source, reported licence, dimensions where present and source attribution wording.
-- Builds plain-text attribution, including an optional statement of your changes.
+- Choose **Inspect & credit** to describe changes on a work. Notes stay in this tab for the matching record and source link. Choose **Save credits TXT** for all visible works, or open **View shortlist** to download only your picks with their notes. CSV and JSON retain the original metadata without change notes.
+- Licence and creator narrow the current page or an imported receipt immediately. **Clear filters** restores all its rows without a new request. Changing media type requires a new search.
 - Provides a tab-local shortlist, CSV and timestamped JSON export, and validated receipt import.
 - Caches up to 30 responses within the tab, spaces requests at least 1.5 seconds apart, and preserves the last result on errors. No request is made on each keystroke.
 
@@ -26,7 +27,7 @@ The 23 November 2026 contract check returned real Halifax waterfront media, a cr
 
 ## Privacy
 
-Only submitting a search sends query text and filters to Wikimedia. Enabled thumbnails contact their media hosts; switch previews off before searching for links only. Audio uses preload=none and loads when played. Imported receipts and shortlist choices remain in memory. No localStorage, account, tracking of search words, or hidden uploads. The shared CoolCode page counter is independent of search inputs.
+A submitted text search sends the words and media type to Wikimedia Commons. Licence and creator filters stay in the browser. Place lookups use English Wikipedia and nearby searches send coordinates and radius to Wikimedia Commons. Enabled thumbnails contact their media hosts; switch previews off before searching for links only. Audio uses preload=none and loads when played. Imported receipts and shortlist choices remain in memory. No localStorage, account, tracking of search words, or hidden uploads. The shared CoolCode page counter is independent of search inputs.
 
 ## Expand or customize
 
